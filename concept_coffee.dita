@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="concept_coffee">
+
+    <title>What is coffee?</title>
+    
+    <shortdesc>Coffee is a brewed beverage made from roasted coffee beans, valued worldwide for its aroma, flavor, and stimulating effects.</shortdesc>
+    
+    <conbody>
+        <p>Coffee is produced from the seeds of the Coffea plant, which are harvested, processed, roasted, and ground before brewing. Its taste profile varies widely depending on bean variety, origin, roasting level, and preparation method.</p>
+        
+        <example>
+            <p>For instance, Arabica coffee is known for its smooth and aromatic qualities:</p>
+            <ul>
+                <li>Arabica beans typically offer sweeter, softer flavors with hints of fruit or sugar.</li>
+                <li>They contain less caffeine than Robusta beans, contributing to a milder taste.</li>
+            </ul>
+        </example>
+    </conbody>
+</concept>
