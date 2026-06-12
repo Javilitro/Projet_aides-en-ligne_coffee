@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
 <concept id="concept_coffee">
-
     <title>What is coffee?</title>
     
     <shortdesc>Coffee is a brewed beverage made from roasted coffee beans, valued worldwide for its aroma, flavor, and stimulating effects.</shortdesc>
@@ -16,5 +15,19 @@
                 <li>They contain less caffeine than Robusta beans, contributing to a milder taste.</li>
             </ul>
         </example>
+        
+        <section>
+            <title>Main Coffee Varieties</title>
+            <dl>
+                <dlentry>
+                    <dt>Arabica (Coffea arabica)</dt>
+                    <dd>Accounts for the majority of global coffee production, known for its complex, acidic, and nuanced flavor profiles.</dd>
+                </dlentry>
+                <dlentry>
+                    <dt>Robusta (Coffea canephora)</dt>
+                    <dd>Characterized by a stronger, more bitter taste, higher caffeine content, and a heavier body, often used in espresso blends and instant coffee.</dd>
+                </dlentry>
+            </dl>
+        </section>
     </conbody>
 </concept>

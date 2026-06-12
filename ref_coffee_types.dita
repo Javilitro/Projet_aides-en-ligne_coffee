@@ -36,6 +36,23 @@
                 <propvalue>Subtype of Liberica grown mainly in Southeast Asia. Used as a flavor enhancer in blends.</propvalue>
                 <propdesc>Provides tart, fruity, and complex flavors.</propdesc>
             </property>
+            
+            <property>
+                <proptype>Geisha (Arabica)</proptype>
+                <propvalue>Highly prized premium variety, delicate crops requiring meticulous cultivation. Used in elite tasting competitions.</propvalue>
+                <propdesc>Exceptionally crisp and tea-like body with intense jasmine, peach, and bergamot aromas.</propdesc>
+            </property>
         </properties>
+        
+        <section id="storage_specs">
+            <title>Technical Storage Specifications</title>
+            <p>To preserve the volatile aromatic compounds described above, green and roasted coffee beans must be protected from four environmental degradation factors:</p>
+            <ul>
+                <li><b>Oxygen:</b> Accelerates staling and lipid oxidation. Store in one-way valve bags.</li>
+                <li><b>Moisture:</b> Relative humidity should be kept under 60% to prevent mold growth.</li>
+                <li><b>Light:</b> UV rays degrade bean organic structures; use opaque containers.</li>
+                <li><b>Temperature:</b> Keep in a stable environment between 15°C and 25°C.</li>
+            </ul>
+        </section>
     </refbody>
 </reference>
