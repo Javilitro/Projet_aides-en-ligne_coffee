@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="task_making_coffee">
+<title>Preparing a Cup of Coffee</title>
+    <shortdesc>How to prepare a cup of coffe</shortdesc>
+<taskbody>
+    <steps>
+        <step>
+            <cmd>Measure the coffee beans or ground coffee.</cmd>
+            <info>Use approximately 10–12 grams of coffee per 180 ml of water.</info>
+        </step>
+        
+        <step>
+            <cmd>Grind the coffee beans.</cmd>
+            <info>Choose a medium grind for most drip coffee makers.</info>
+        </step>
+        
+        <step>
+            <cmd>Heat the water.</cmd>
+            <info>Ideal brewing temperature is between 90°C and 96°C.</info>
+        </step>
+        
+        <step>
+            <cmd>Add the coffee to the filter or brewing chamber.</cmd>
+        </step>
+        
+        <step>
+            <cmd>Pour the hot water over the coffee grounds.</cmd>
+            <info>Ensure even saturation for optimal extraction.</info>
+        </step>
+        
+        <step>
+            <cmd>Allow the coffee to brew.</cmd>
+            <info>This typically takes 3–4 minutes depending on the method.</info>
+        </step>
+        
+        <step>
+            <cmd>Serve the coffee.</cmd>
+            <info>You may add milk, sugar, or flavorings according to preference.</info>
+        </step>
+    </steps>
+</taskbody>
+</task>

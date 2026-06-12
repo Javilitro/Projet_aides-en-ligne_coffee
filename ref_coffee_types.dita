@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="ref_coffee_types">
+    <title>Coffee Bean Types Reference</title>
+    
+    <shortdesc>Reference information describing the characteristics, flavor profiles, and common uses of the most widely known coffee bean varieties.</shortdesc>
+    
+    <refbody>
+        <properties>
+            <prophead>
+                <proptypehd>Bean Type</proptypehd>
+                <propvaluehd>Main Characteristics and Uses</propvaluehd>
+                <propdeschd>Flavor Implications</propdeschd>
+            </prophead>
+            
+            <property>
+                <proptype>Arabica</proptype>
+                <propvalue>Grown at high altitudes. Used in specialty coffee, pour-over, and filter brewing.</propvalue>
+                <propdesc>Produces smooth, sweet, and aromatic flavors with fruity or floral notes.</propdesc>
+            </property>
+            
+            <property>
+                <proptype>Robusta</proptype>
+                <propvalue>Hardier plant with higher caffeine. Commonly used in espresso blends and instant coffee.</propvalue>
+                <propdesc>Creates strong, earthy, and bitter flavors.</propdesc>
+            </property>
+            
+            <property>
+                <proptype>Liberica</proptype>
+                <propvalue>Large, irregular beans with limited global production. Used in regional blends.</propvalue>
+                <propdesc>Offers smoky, woody, and floral notes with a bold aftertaste.</propdesc>
+            </property>
+            
+            <property>
+                <proptype>Excelsa</proptype>
+                <propvalue>Subtype of Liberica grown mainly in Southeast Asia. Used as a flavor enhancer in blends.</propvalue>
+                <propdesc>Provides tart, fruity, and complex flavors.</propdesc>
+            </property>
+        </properties>
+    </refbody>
+</reference>
